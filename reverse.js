@@ -1,0 +1,13 @@
+// Reverse a string without using .reverse()
+function reverseString(str) 
+{
+var reversed = '';
+for (var i= str.length-1; i >=0; i--)
+{
+ reversed+= str[i];
+}
+return reversed;
+
+}
+console.log(reverseString("elephant"));
+console.log(reverseString("malayalam"));
